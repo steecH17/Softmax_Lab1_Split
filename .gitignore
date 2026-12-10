@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+cpu_smoke/
+gpu_smoke/
+cpu_results/
+gpu_results/
+softmax
+*.o
+*.exe
+*.zip
+*.docx
